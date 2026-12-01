@@ -6,6 +6,8 @@ Watch AI coding agents build software, live.
 
 AgentCode Live observes workspace files from VS Code and shows their captured changes in the editor, Explorer and a local timeline. It works with your existing Codex extension, Codex CLI, DeepSeek Harness and scripts.
 
+[Watch the 30-second quick demo (MP4)](docs/images/agentcode-live-30s.mp4) · [Download the VSIX](https://github.com/sanda-tt/agentcode-live/releases)
+
 ![VS Code timeline showing added and removed C code](docs/images/timeline.png)
 
 ## Install and try
