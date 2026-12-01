@@ -6,6 +6,8 @@
 
 AgentCode Live 在 VS Code 中观察工作区文件变化，并在编辑器、资源管理器和本地时间线中展示快照。它支持现有的 Codex 扩展、Codex CLI、DeepSeek Harness 和外部脚本。
 
+[看 30 秒上手演示（MP4）](docs/images/agentcode-live-30s.mp4) · [下载 VSIX 安装包](https://github.com/sanda-tt/agentcode-live/releases)
+
 ![VS Code 时间线展示 C 源码的增删](docs/images/timeline.png)
 
 ## 安装与体验
